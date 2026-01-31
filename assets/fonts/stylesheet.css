@@ -1,0 +1,50 @@
+@font-face {
+    font-family: 'tommy font';
+    src: url('tommyfontbold-Regular.woff2') format('woff2'),
+        url('tommyfontbold-Regular.woff') format('woff'),
+        url('tommyfontbold-Regular.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'tommy font';
+    src: url('tommyfont-Regular.woff2') format('woff2'),
+        url('tommyfont-Regular.woff') format('woff'),
+        url('tommyfont-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'tommy font';
+    src: url('tommyfontbold-Regular_1.woff2') format('woff2'),
+        url('tommyfontbold-Regular_1.woff') format('woff'),
+        url('tommyfontbold-Regular_1.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'tommy font';
+    src: url('tommyfont-Regular_1.woff2') format('woff2'),
+        url('tommyfont-Regular_1.woff') format('woff'),
+        url('tommyfont-Regular_1.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'TOMMY HILFIGER AF';
+    src: url('TOMMYHILFIGERAF.woff2') format('woff2'),
+        url('TOMMYHILFIGERAF.woff') format('woff'),
+        url('TOMMYHILFIGERAF.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
